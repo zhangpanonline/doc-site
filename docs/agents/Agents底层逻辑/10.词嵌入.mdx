@@ -5,9 +5,17 @@ description: "词嵌入：用高维向量表达Token语义与词间数学关系�
 displayed_sidebar: agentsCore
 ---
 
+:::tip 交互实验：词嵌入
+<div style={{display: 'inline-block'}}><a href="/neural-lab/#/embedding" target="_blank" rel="noopener noreferrer"><strong>Transformer 前向传播 — 第一阶段：词嵌入 ↗</strong></a></div>
+:::
+
 # 词嵌入 word embedding
 
 > 词嵌入是 transformer 架构前向传播的第一个阶段
+
+:::tip 词嵌入
+词嵌入层把 token ID 映射为多维稠密向量，作为模型表示的起点；但维度不是各自独立解释语义，语义由整个向量在表示空间中的位置共同承载，且后续层会基于上下文大幅改写这个表示。
+:::
 
 ## Token的问题
 
@@ -77,3 +85,7 @@ displayed_sidebar: agentsCore
 
 - **上下文长度**：传入到 transformer 神经网络的 Token 数量。
 - **上下文窗口长度**：transformer 神经网络能容纳的最大 Token 数量。
+:::tip 名词
+卷积神经网络（CNN）—— 图像领域经典架构，用于识别图片，属于计算机视觉领域，也是神经网络、深度学习的一种特殊类型。  
+循环神经网络（RNN）—— 用于处理序列数据，如文本、语音等，他可能会将一个层的输出再倒回去反馈给之前的层形成循环迭代。
+:::
